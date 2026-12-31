@@ -18,12 +18,12 @@ requirements:
   host:
     - pip
     - python {{ python_min }}
-    - setuptools
+    - hatchling
   run:
     - celery >=5.0
     - python >={{ python_min }}
     - python-dateutil
-    - redis-py >=3.2
+    - redis-py >=4.5
     - tenacity
 
 test:
