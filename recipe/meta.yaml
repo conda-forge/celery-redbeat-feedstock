@@ -1,5 +1,5 @@
 {% set name = "celery-redbeat" %}
-{% set version = "2.5.0" %}
+{% set version = "2.5.1" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: "https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/celery_redbeat-{{ version }}.tar.gz"
-  sha256: 9b6bb60d6019c87b42b25f6bc01619da74842b914de394b05b53f75bbba96992
+  sha256: 242fe5f066ab8cc4974ca1f6584eec78e7736975a6f4131f9af97c2f50facc26
 
 build:
   noarch: python
